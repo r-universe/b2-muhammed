@@ -1,9 +1,10 @@
 {
   "id": 181004748,
   "created_at": "2026-11-11T19:47:30.000Z",
-  "repository_selection": "all",
+  "repository_selection": "selected",
   "permissions": {
     "metadata": "read",
     "statuses": "write"
-  }
+  },
+  "repositories": [".github"]
 }
